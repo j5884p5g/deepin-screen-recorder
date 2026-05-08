@@ -57,3 +57,4 @@ We encourage you to report issues and contribute changes
 ## License
 
 Deepin Screen Recorder is licensed under [GPL-3.0-or-later](LICENSE).
+Pwned
